@@ -339,38 +339,6 @@ section:hover .sectionhead .kicker:before{width:34px}
 @media(prefers-reduced-motion:reduce){.motion-item{opacity:1;transform:none;filter:none;transition:none}.motion-tilt{transform:none!important;will-change:auto}.card:after,.role-card:after,.purpose-mission-card:after,.faq-item:after,.contactbox:after,.season:before,.older-season:before,.ftc-season-feature:before,.gallery .tile:before{animation:none!important;transition:none!important}.nrl-live-dot,.status-dot,.nrl-scan,.purpose-orbit-one,.purpose-orbit-two,.teaser-robot{animation:none!important}}
 
 
-/* TEAM FEARLESS PHOTO ARCHIVE */
-.photo-archive{position:relative;overflow:hidden;background:radial-gradient(circle at 90% 0%,rgba(255,116,23,.09),transparent 30%),linear-gradient(145deg,#0b0d12,#08090d)}
-.photo-archive-intro{max-width:650px;color:var(--muted);margin:12px 0 0}
-.photo-filterbar{display:flex;gap:9px;flex-wrap:wrap;margin:28px 0 24px}
-.photo-filter{border:1px solid var(--line);background:#101218;color:#aeb5c0;border-radius:999px;padding:9px 15px;font:inherit;font-size:12px;font-weight:900;letter-spacing:.06em;cursor:pointer;transition:.2s}
-.photo-filter:hover,.photo-filter.active{border-color:var(--orange);background:rgba(255,116,23,.12);color:#fff}
-.photo-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-.photo-card{position:relative;min-height:220px;border:1px solid #292e38;border-radius:17px;overflow:hidden;background:linear-gradient(145deg,#171b23,#0b0d12);cursor:zoom-in;text-align:left;padding:0;isolation:isolate;transition:transform .25s,border-color .25s,box-shadow .25s}
-.photo-card:hover{transform:translateY(-5px);border-color:var(--orange);box-shadow:0 18px 45px rgba(0,0,0,.3)}
-.photo-card.featured{grid-column:span 2;grid-row:span 2;min-height:454px}
-.photo-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .55s;z-index:-1}
-.photo-card:hover img{transform:scale(1.045)}
-.photo-card:after{content:"";position:absolute;inset:25% 0 0;background:linear-gradient(180deg,transparent,rgba(3,4,7,.94));z-index:0;pointer-events:none}
-.photo-card-copy{position:absolute;z-index:2;left:18px;right:18px;bottom:17px}
-.photo-card-copy small{display:block;color:var(--orange2);font-size:10px;font-weight:950;letter-spacing:.15em;text-transform:uppercase;margin-bottom:5px}
-.photo-card-copy strong{display:block;font-size:18px;line-height:1.2;color:#fff}
-.photo-card-copy span{display:block;font-size:12px;color:#c4c9d1;margin-top:5px}
-.photo-empty{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;background:radial-gradient(circle at 50% 42%,rgba(255,116,23,.13),transparent 42%),linear-gradient(145deg,#191d26,#090b10);color:#8c95a3;z-index:-1}
-.photo-empty b{font-size:34px;color:rgba(255,116,23,.8);font-weight:500}
-.photo-empty span{font-size:10px;font-weight:900;letter-spacing:.14em;text-transform:uppercase}
-.photo-card.has-image .photo-empty{display:none}
-.photo-card[hidden]{display:none!important}
-.photo-archive-note{display:flex;align-items:center;gap:10px;margin-top:22px;color:#8f98a6;font-size:12px}
-.photo-archive-note i{width:7px;height:7px;border-radius:50%;background:var(--orange);box-shadow:0 0 12px rgba(255,116,23,.6)}
-.photo-viewer{display:none;position:fixed;inset:0;z-index:1200;background:rgba(3,4,7,.96);backdrop-filter:blur(16px);align-items:center;justify-content:center;padding:55px 24px 75px}
-.photo-viewer.open{display:flex}
-.photo-viewer img{max-width:min(92vw,1400px);max-height:82vh;object-fit:contain;border-radius:12px;box-shadow:0 25px 80px #000}
-.photo-viewer-caption{position:absolute;bottom:22px;left:20px;right:20px;text-align:center;color:#fff;font-weight:850}
-.photo-viewer-close{position:absolute;right:22px;top:18px;border:1px solid #454b56;background:#151922;color:#fff;border-radius:999px;padding:10px 15px;cursor:pointer;font-weight:900}
-@media(max-width:900px){.photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.photo-card.featured{min-height:340px}}
-@media(max-width:540px){.photo-grid{grid-template-columns:1fr}.photo-card,.photo-card.featured{grid-column:auto;grid-row:auto;min-height:235px}.photo-card.featured{min-height:300px}.photo-filterbar{gap:7px}.photo-filter{padding:8px 12px}}
-
 </style></style>
 
 <style>
@@ -536,7 +504,7 @@ section:hover .sectionhead .kicker:before{width:34px}
 <body>
 <nav><div class="container nav">
 <a class="brand" href="#home"><img class="brand-logo" src="assets/branding/logo.jpg.png" alt="Team Fearless logo"><span>TEAM <b>FEARLESS</b></span></a>
-<div class="navlinks" id="primary-navigation"><a href="#about">About</a><a href="#purpose">Our Purpose</a><a href="#seasons">FTC</a><a href="#nrl">NRL</a><a href="#quick-answers">Quick Answers</a><a href="#team">Team</a><a href="#photos">Photos</a><a href="#lab">Interactive</a><a href="#contact">Contact</a></div>
+<div class="navlinks" id="primary-navigation"><a href="#about">About</a><a href="#purpose">Our Purpose</a><a href="#seasons">FTC</a><a href="#nrl">NRL</a><a href="#quick-answers">Quick Answers</a><a href="#team">Team</a><a href="#lab">Interactive</a><a href="#contact">Contact</a></div>
 <button class="menu" aria-label="Open menu" aria-expanded="false" aria-controls="primary-navigation" onclick="toggleMenu()">☰</button>
 </div></nav>
 
@@ -700,6 +668,13 @@ section:hover .sectionhead .kicker:before{width:34px}
 </div>
 </div>
 
+
+<div class="ftc-showcase nrl-season-showcase">
+<article class="ftc-season-feature">
+<div class="ftc-season-media"><img src="assets/nrl/nrl-2026-27-team.jpg" alt="Team Fearless at the 2026–27 National Robotics League season"><div class="ftc-season-overlay"><span>NRL • 2026–27</span><b>CHAPTER 01</b></div></div>
+<div class="ftc-season-copy"><div class="mini">2026–27 • NATIONAL ROBOTICS LEAGUE</div><h3>BUILD. IMPACT. INSPIRE.</h3><p>Our first NRL season took us from the Mumbai Regionals to the Nationals. We earned the <strong>Changemakers Award</strong> at Regionals and were recognised as <strong>Community Champions</strong> at the Nationals — a season defined by engineering, outreach and impact beyond the arena.</p><div class="ftc-season-meta"><span>🏆 <small>CHANGEMAKERS</small></span><span>🏆 <small>COMMUNITY CHAMPIONS</small></span><span>NRL <small>NATIONALS</small></span></div><div class="season-milestones"><span>SEASON MILESTONES</span><div class="season-milestones-list"><span><b>2026</b> MUMBAI REGIONALS — CHANGEMAKERS AWARD</span><span><b>2026</b> NATIONALS — COMMUNITY CHAMPIONS</span></div></div><div class="showcase-photo-strip-label">SEASON MOMENTS</div><div class="showcase-photo-strip four"><div class="showcase-photo"><img src="assets/nrl/nrl-2026-27-robot.jpg" alt="Team Fearless NRL competition robot"><span>ROBOT</span></div><div class="showcase-photo"><img src="assets/nrl/nrl-2026-27-regionals.jpg" alt="Team Fearless at the NRL Mumbai Regionals"><span>MUMBAI REGIONALS</span></div><div class="showcase-photo"><img src="assets/nrl/nrl-2026-27-changemakers.jpg" alt="Team Fearless Changemakers Award"><span>CHANGEMAKERS</span></div><div class="showcase-photo"><img src="assets/nrl/nrl-2026-27-community-champions.jpg" alt="Team Fearless Community Champions at Nationals"><span>COMMUNITY CHAMPIONS</span></div></div></div>
+</article>
+</div>
 </div></section>
 
 
@@ -743,28 +718,6 @@ section:hover .sectionhead .kicker:before{width:34px}
 </div>
 </div></section>
 
-
-<section id="photos" class="photo-archive reveal"><div class="container">
-<div class="sectionhead"><div><div class="kicker">07 — The Fearless Archive</div><h2>Moments that<br><span class="orange">made us.</span></h2></div><p class="photo-archive-intro">From the regional arena to the national stage — the people, machines and milestones behind the Team Fearless journey.</p></div>
-<div class="photo-filterbar" role="group" aria-label="Filter photo gallery">
-<button class="photo-filter active" type="button" data-photo-filter="all">ALL MOMENTS</button><button class="photo-filter" type="button" data-photo-filter="regionals">MUMBAI REGIONALS</button><button class="photo-filter" type="button" data-photo-filter="nationals">NATIONALS</button><button class="photo-filter" type="button" data-photo-filter="robot">THE ROBOT</button><button class="photo-filter" type="button" data-photo-filter="team">TEAM MOMENTS</button>
-</div>
-<div class="photo-grid" id="fearlessPhotoGrid">
-<button class="photo-card featured" type="button" data-category="regionals" data-caption="Changemakers Award — Mumbai Regionals"><span class="photo-empty"><b>✦</b><span>Photo coming soon</span></span><img src="assets/nrl/regionals-01.jpg" alt="Team Fearless receiving the Changemakers Award at the Mumbai Regionals" loading="lazy"><span class="photo-card-copy"><small>01 / MUMBAI REGIONALS</small><strong>Changemakers Award</strong><span>The moment our impact was recognised.</span></span></button>
-<button class="photo-card" type="button" data-category="regionals" data-caption="Team Fearless at the Mumbai Regionals"><span class="photo-empty"><b>⌁</b><span>Photo coming soon</span></span><img src="assets/nrl/regionals-02.jpg" alt="Team Fearless at the Mumbai Regionals" loading="lazy"><span class="photo-card-copy"><small>REGIONALS</small><strong>The arena</strong><span>Our first NRL milestone.</span></span></button>
-<button class="photo-card" type="button" data-category="regionals" data-caption="The regional team moment"><span class="photo-empty"><b>✧</b><span>Photo coming soon</span></span><img src="assets/nrl/regionals-03.jpg" alt="Team Fearless celebrating at the Mumbai Regionals" loading="lazy"><span class="photo-card-copy"><small>REGIONALS</small><strong>One team. One mission.</strong></span></button>
-<button class="photo-card featured" type="button" data-category="nationals" data-caption="Community Champions — NRL Nationals"><span class="photo-empty"><b>🏆</b><span>Photo coming soon</span></span><img src="assets/nrl/nationals-01.jpg" alt="Team Fearless recognised as Community Champions at the NRL Nationals" loading="lazy"><span class="photo-card-copy"><small>02 / NRL NATIONALS</small><strong>Community Champions</strong><span>Our work beyond the competition field.</span></span></button>
-<button class="photo-card" type="button" data-category="nationals" data-caption="Team Fearless at the NRL Nationals"><span class="photo-empty"><b>⌁</b><span>Photo coming soon</span></span><img src="assets/nrl/nationals-02.jpg" alt="Team Fearless at the NRL Nationals" loading="lazy"><span class="photo-card-copy"><small>NATIONALS</small><strong>The national stage</strong><span>A milestone to remember.</span></span></button>
-<button class="photo-card" type="button" data-category="nationals" data-caption="The Community Champions celebration"><span class="photo-empty"><b>✧</b><span>Photo coming soon</span></span><img src="assets/nrl/nationals-03.jpg" alt="Team Fearless celebrating the Community Champions recognition" loading="lazy"><span class="photo-card-copy"><small>NATIONALS</small><strong>Worth every effort</strong></span></button>
-<button class="photo-card" type="button" data-category="robot" data-caption="Team Fearless robot — 2026–27"><span class="photo-empty"><b>⚙</b><span>Photo coming soon</span></span><img src="assets/2026-27/robot-01.jpg" alt="Team Fearless competition robot" loading="lazy"><span class="photo-card-copy"><small>03 / ENGINEERING</small><strong>The machine</strong><span>Designed, built and tested together.</span></span></button>
-<button class="photo-card" type="button" data-category="robot" data-caption="Robot build details"><span class="photo-empty"><b>⌘</b><span>Photo coming soon</span></span><img src="assets/2026-27/robot-02.jpg" alt="Close-up of Team Fearless robot mechanisms" loading="lazy"><span class="photo-card-copy"><small>ENGINEERING</small><strong>Built by iteration</strong></span></button>
-<button class="photo-card" type="button" data-category="robot" data-caption="Robot in action"><span class="photo-empty"><b>↗</b><span>Photo coming soon</span></span><img src="assets/2026-27/robot-03.jpg" alt="Team Fearless robot in action" loading="lazy"><span class="photo-card-copy"><small>ON THE FIELD</small><strong>Made to move</strong></span></button>
-<button class="photo-card" type="button" data-category="team" data-caption="Team Fearless — together"><span class="photo-empty"><b>✦</b><span>Photo coming soon</span></span><img src="assets/team/team-01.jpg" alt="Team Fearless team photograph" loading="lazy"><span class="photo-card-copy"><small>04 / PEOPLE</small><strong>The people behind it</strong><span>Every build is a team effort.</span></span></button>
-<button class="photo-card" type="button" data-category="team" data-caption="Behind the scenes with Team Fearless"><span class="photo-empty"><b>◎</b><span>Photo coming soon</span></span><img src="assets/team/team-02.jpg" alt="Team Fearless working together" loading="lazy"><span class="photo-card-copy"><small>BEHIND THE SCENES</small><strong>Learning together</strong></span></button>
-<button class="photo-card" type="button" data-category="team" data-caption="Team Fearless memories"><span class="photo-empty"><b>✧</b><span>Photo coming soon</span></span><img src="assets/team/team-03.jpg" alt="Team Fearless celebrating together" loading="lazy"><span class="photo-card-copy"><small>MEMORIES</small><strong>Made of moments</strong></span></button>
-</div><div class="photo-archive-note"><i></i><span>Photo slots are ready. Add your images to the matching folders using the filenames shown in the image paths.</span></div>
-</div></section>
-<div class="photo-viewer" id="photoViewer" role="dialog" aria-modal="true" aria-label="Photo viewer"><button class="photo-viewer-close" type="button" aria-label="Close photo">✕ CLOSE</button><img src="" alt="" id="photoViewerImage"><div class="photo-viewer-caption" id="photoViewerCaption"></div></div>
 
 <section id="lab" class="reveal"><div class="container">
 <div class="sectionhead"><div><div class="kicker">08 — Interactive Experience</div><h2>Control the robot.</h2></div><p>Curious what it feels like to drive a robot? Step inside the Fearless Control Room.</p></div>
@@ -853,17 +806,7 @@ document.addEventListener('DOMContentLoaded',()=>{
  }
 })();
 
-/* Fearless photo archive: filters, graceful empty slots and image viewer. */
-(()=> {
- const grid=document.getElementById('fearlessPhotoGrid');if(!grid)return;
- const cards=[...grid.querySelectorAll('.photo-card')],filters=[...document.querySelectorAll('[data-photo-filter]')];
- cards.forEach(card=>{const img=card.querySelector('img');const ready=()=>card.classList.add('has-image');img.addEventListener('load',ready);img.addEventListener('error',()=>img.remove());if(img.complete&&img.naturalWidth)ready()});
- filters.forEach(btn=>btn.addEventListener('click',()=>{filters.forEach(b=>b.classList.toggle('active',b===btn));const type=btn.dataset.photoFilter;cards.forEach(card=>card.hidden=type!=='all'&&card.dataset.category!==type)}));
- const viewer=document.getElementById('photoViewer'),viewImg=document.getElementById('photoViewerImage'),caption=document.getElementById('photoViewerCaption'),close=viewer.querySelector('.photo-viewer-close');
- function hide(){viewer.classList.remove('open');viewImg.src='';document.body.style.overflow=''}
- cards.forEach(card=>card.addEventListener('click',()=>{const img=card.querySelector('img');if(!img||!img.getAttribute('src'))return;viewImg.src=img.src;viewImg.alt=img.alt;caption.textContent=card.dataset.caption||img.alt;viewer.classList.add('open');document.body.style.overflow='hidden';close.focus()}));
- close.addEventListener('click',hide);viewer.addEventListener('click',e=>{if(e.target===viewer)hide()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&viewer.classList.contains('open'))hide()});
-})();
+;
 
 </script>
 </body>
